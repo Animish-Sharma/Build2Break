@@ -1,0 +1,5 @@
+wan.gguf
+backend/env/
+backend/uploads/
+backend/__pycache__/
+backend/mfput.log

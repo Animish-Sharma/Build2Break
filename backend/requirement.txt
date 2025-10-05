@@ -1,0 +1,38 @@
+# ---------------- Core Web Framework ----------------
+fastapi>=0.111.0
+uvicorn[standard]>=0.30.0
+python-multipart>=0.0.9
+
+# ---------------- PDF Processing ----------------
+PyMuPDF>=1.24.0          # fitz — for text & image extraction
+pdfminer.six>=20231228    # backup PDF text parser
+Pillow>=10.3.0            # for image processing
+
+# ---------------- AI / LLM Interface ----------------
+ollama>=0.1.9             # local LLM calls to Ollama
+openai>=1.35.0            # optional: if using OpenAI API fallback
+
+# ---------------- Diffusion Video Generation ----------------
+torch>=2.3.0
+transformers>=4.41.2
+diffusers>=0.29.0
+imageio>=2.34.1
+accelerate>=0.31.0
+safetensors>=0.4.3
+
+# ---------------- Visualization / Animation ----------------
+manim>=0.19.0
+numpy>=1.26.0
+
+# ---------------- Utility / File Handling ----------------
+tqdm>=4.66.4
+requests>=2.32.3
+tempfile2>=0.0.9
+shutilwhich>=1.1.0
+
+# ---------------- CORS + Static Files ----------------
+starlette>=0.37.2
+
+# ---------------- Optional: If you’re chunking text, summaries ----------------
+nltk>=3.9.1
+textwrap3>=0.9.2
